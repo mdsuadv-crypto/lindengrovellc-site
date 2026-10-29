@@ -1,0 +1,83 @@
+/* Linden Grove Consulting - page styles. Uses only tokens from tokens.css */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;font-family:var(--font-body);font-size:var(--text-body);line-height:var(--leading-body);
+  color:var(--color-ink);background:var(--color-ivory);font-weight:var(--weight-body)}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--font-heading);font-weight:var(--weight-heading);line-height:var(--leading-heading);margin:0 0 var(--space-2)}
+h1{font-size:var(--text-h1)} h2{font-size:var(--text-h2)} h3{font-size:var(--text-h3)}
+p{margin:0 0 var(--space-2)}
+.wrap{max-width:var(--max-width);margin:0 auto;padding:0 var(--space-3)}
+.skip{position:absolute;left:-999px;top:0;background:var(--color-gold-500);color:var(--color-green-800);padding:.5rem 1rem;z-index:100}
+.skip:focus{left:0}
+:focus-visible{outline:3px solid var(--color-gold-500);outline-offset:3px}
+.eyebrow{font-size:var(--text-small);letter-spacing:var(--tracking-caps);text-transform:uppercase;font-weight:var(--weight-strong);
+  color:var(--color-gold-700);margin-bottom:var(--space-1)}
+.on-dark{background:var(--color-green-800);color:var(--color-ivory)}
+.on-dark h1,.on-dark h2{color:var(--color-gold-300)}
+.on-dark .eyebrow{color:var(--color-gold-500)}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:var(--color-green-800);border-bottom:1px solid rgba(190,175,145,.25)}
+.site-header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--space-1) var(--space-3);padding-top:.5rem;padding-bottom:.5rem}
+.brand{flex:0 0 auto;display:block}
+.brand img{height:76px;width:auto;max-width:none}
+.nav{display:flex;gap:var(--space-4)}
+.nav a{color:var(--color-gold-300);text-decoration:none;font-size:var(--text-small);letter-spacing:var(--tracking-caps);text-transform:uppercase;font-weight:var(--weight-strong);padding:.5rem 0;border-bottom:2px solid transparent}
+.nav a:hover{border-bottom-color:var(--color-gold-500)}
+
+/* Hero */
+.hero{padding:var(--space-7) 0 var(--space-6)}
+.hero .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:var(--space-5);align-items:center}
+.hero p.lead{font-size:var(--text-lead);max-width:36rem;color:var(--color-ivory);opacity:.92}
+.hero .mark{justify-self:center;width:min(320px,100%)}
+.btn{display:inline-block;margin-top:var(--space-2);padding:.9rem 1.8rem;background:var(--color-gold-500);color:var(--color-green-800);
+  font-weight:var(--weight-strong);text-decoration:none;border-radius:var(--radius);letter-spacing:.04em;transition:background .2s}
+.btn:hover{background:var(--color-gold-300)}
+
+/* Sections */
+section{padding:var(--space-6) 0}
+.section-head{max-width:40rem;margin-bottom:var(--space-5)}
+
+/* Services */
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:var(--space-3);list-style:none;margin:0;padding:0;counter-reset:s}
+.services li{grid-column:span 1;background:var(--color-white);border:1px solid var(--color-line);border-top:3px solid var(--color-gold-500);border-radius:var(--radius);
+  padding:var(--space-4) var(--space-3);box-shadow:var(--shadow);counter-increment:s}
+.services li::before{content:counter(s,decimal-leading-zero);display:block;font-family:var(--font-heading);font-size:var(--text-h3);color:var(--color-gold-700);margin-bottom:var(--space-1)}
+.services h3{margin:0;font-size:var(--text-h3)}
+
+@media (min-width:960px){
+  .services{grid-template-columns:repeat(6,1fr)}
+  .services li{grid-column:span 2}
+  .services li:nth-child(n+4){grid-column:span 3}
+}
+
+/* About */
+.about{background:var(--color-white)}
+.about .wrap{display:grid;grid-template-columns:340px 1fr;gap:var(--space-5);align-items:start}
+.about img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.values{color:var(--color-ink-muted)}
+
+/* Contact */
+.contact{text-align:center}
+.contact .channels{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--space-2) var(--space-5);margin-top:var(--space-4);font-size:var(--text-lead)}
+.contact a{color:var(--color-gold-300);text-underline-offset:.25em}
+.contact a:hover{color:var(--color-white)}
+
+/* Footer */
+.site-footer{background:var(--color-green-900);color:var(--color-gold-500);padding:var(--space-4) 0;font-size:var(--text-small);text-align:center}
+
+/* Responsive */
+@media (max-width:960px){
+  .hero .wrap,.about .wrap{grid-template-columns:1fr}
+  .hero .mark{width:150px;order:-1;justify-self:start}
+  .about img{max-width:340px}
+  .hero{padding:var(--space-5) 0}
+}
+@media (max-width:640px){
+  .brand img{height:56px}
+  .nav{gap:var(--space-3);width:100%;justify-content:center;padding-bottom:.25rem}
+  section{padding:var(--space-5) 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
