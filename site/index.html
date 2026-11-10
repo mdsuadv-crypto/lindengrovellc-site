@@ -45,9 +45,35 @@
         <p class="eyebrow">AI Consulting for Higher Education</p>
         <h1>Closing the gap between AI ambition and measurable results.</h1>
         <p class="lead">Linden Grove Consulting is an AI consulting firm serving small and mid-size colleges and universities across the U.S. We help institutions equip their leadership teams for AI adoption and implement safe, governed automations.</p>
-        <a class="btn" href="#contact">Contact us</a>
       </div>
-      <img class="mark" src="images/logo-mark.jpg" alt="" width="325" height="325">
+      <form class="contact-form hero-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+        <h2 class="form-title">Send us a message</h2>
+        <input type="hidden" name="access_key" value="c3c11859-acea-44c3-bf83-0aeb2ea66d89">
+        <input type="hidden" name="subject" value="New message from lindengrovellc.com">
+        <input type="hidden" name="from_name" value="Linden Grove Consulting website">
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <div class="row">
+          <div class="field">
+            <label for="cf-name">Name</label>
+            <input id="cf-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="cf-email">Email</label>
+            <input id="cf-email" name="email" type="email" autocomplete="email" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="cf-org">Institution <span class="opt">(optional)</span></label>
+          <input id="cf-org" name="institution" type="text" autocomplete="organization">
+        </div>
+        <div class="field">
+          <label for="cf-message">How can we help?</label>
+          <textarea id="cf-message" name="message" rows="3" required></textarea>
+        </div>
+        <button class="btn" type="submit">Contact us</button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
     </div>
   </section>
 
@@ -58,11 +84,31 @@
         <h2>How we help institutions move forward with AI</h2>
       </div>
       <ul class="services">
-        <li><h3>AI readiness assessments</h3></li>
-        <li><h3>Governance, strategy and policy</h3></li>
-        <li><h3>Faculty and staff training</h3></li>
-        <li><h3>Automation roadmaps and implementation</h3></li>
-        <li><h3>Partial or full Acting Chief AI Officer (CAIO) services</h3></li>
+        <li>
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9z"/><path d="M9 14l2 2 4-4"/></svg></span>
+          <h3>AI readiness assessments</h3>
+          <p>A clear picture of where your institution stands today, from data and tools to skills and risks, with prioritized next steps.</p>
+        </li>
+        <li>
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+          <h3>Governance, strategy and policy</h3>
+          <p>Practical frameworks and policies that let your campus use AI responsibly, with guardrails that fit your culture and compliance needs.</p>
+        </li>
+        <li>
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/><path d="M22 9v6"/></svg></span>
+          <h3>AI Training</h3>
+          <p>Hands-on training that gives leaders, faculty and staff the confidence and skills to use AI well in their daily work.</p>
+        </li>
+        <li>
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h7a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h7"/></svg></span>
+          <h3>Automation roadmaps and implementation</h3>
+          <p>A sequenced plan for safe, governed automations, and help putting it into practice so results are measurable.</p>
+        </li>
+        <li>
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 21l5-3 5 3-1.5-7"/></svg></span>
+          <h3>Chief AI Officer (CAIO) services</h3>
+          <p>Executive-level AI leadership for your institution, on a part-time or full-time basis, without the cost of a full-time hire.</p>
+        </li>
       </ul>
     </div>
   </section>
@@ -94,5 +140,6 @@
 <footer class="site-footer">
   <div class="wrap">&copy; 2026 Linden Grove Consulting LLC</div>
 </footer>
+<script src="js/contact.js" defer></script>
 </body>
 </html>

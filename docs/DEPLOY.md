@@ -38,6 +38,14 @@ Everything else (logo, colors, text) is in this folder: `assets/`, `brand/`, `co
 ## G. Keep OUT of these files
 Passwords, recovery codes, registrar/hosting logins -> password manager.
 
+## I. Contact form setup (Web3Forms)
+The form posts to Web3Forms, which emails each message to you.
+1. Go to web3forms.com, enter the inbox that should receive messages, and get your **access key** by email.
+2. The key is already set in `site/index.html` (hidden `access_key` field). To change it, replace the value there. The key is designed to be public; it only allows sending to your registered address.
+3. After any edit, commit and push. Cloudflare redeploys. Send a test message from the live site.
+Spam: a hidden honeypot field (`botcheck`) is included. If spam appears, enable captcha in the Web3Forms dashboard.
+Privacy: messages pass through Web3Forms. Consider adding a short privacy note to the site.
+
 ## H. Not done yet (optional)
 - Confirm the mailbox/forward for the contact email.
 - Add a privacy policy only if you later add analytics, forms or cookies (none now).

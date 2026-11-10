@@ -3,7 +3,7 @@
 - Domain: lindengrovellc.com (registered via Google Domains, now managed at Squarespace Domains)
 - Site type: single-page static HTML/CSS (no framework, no build step)
 - Sections: Home/intro, Services, About, Contact
-- Features: none (no forms, e-commerce, or blog)
+- Features: contact form emailing the owner (Web3Forms, see docs/DEPLOY.md section I); no e-commerce or blog
 - Hosting (proposed): Cloudflare Pages, deployed from a GitHub repository
 - Flow: this folder (Google Drive) -> GitHub repo -> Cloudflare Pages
 - DNS: edited at Squarespace Domains (or nameservers moved to Cloudflare)
