@@ -120,3 +120,5 @@ section{padding:var(--space-6) 0}
   section{padding:var(--space-5) 0}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.services li{transition:none}}
+.form-note{font-size:var(--text-small);margin:var(--space-1) 0 0}
+.form-note a,.site-footer a{color:inherit;text-decoration:underline}

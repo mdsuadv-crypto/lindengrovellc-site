@@ -48,6 +48,6 @@ Privacy: messages pass through Web3Forms. Consider adding a short privacy note t
 
 ## H. Not done yet (optional)
 - Confirm the mailbox/forward for the contact email.
-- Add a privacy policy only if you later add analytics, forms or cookies (none now).
+- Privacy policy added 2026-11-11 (site/privacy.html). Update it if you add analytics, cookies or new form providers.
 - Add `sitemap.xml`/`robots.txt` if you want; not required for one page.
 - After the site is live, test the share preview (social-share.jpg) by pasting the URL into LinkedIn.
