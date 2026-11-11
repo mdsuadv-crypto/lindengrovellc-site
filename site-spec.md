@@ -11,5 +11,5 @@
 - Tone: professional, modern
 - Fonts: Cormorant Garamond (headings) + Inter (body), via Google Fonts; no script, decorative or blackletter styles
 - Colors: green #122218 and gold #BEAF91, measured from the logo
-- About section: no credentials listed (owner's decision, 2026-10-27)
+- About section: credentials listed as of 2026-11-11 (owner's decision; supersedes 2026-10-27)
 - Contact: mattsiple@lindengrovellc.com, (585) 201-8597 (mailto/tel links)
